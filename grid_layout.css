@@ -1,0 +1,77 @@
+/*Mobile*/
+.container {
+    display: grid;
+    grid-template-areas: 
+    "Header" 
+    "nav" 
+    "content" 
+    "ads" 
+    "Footer";
+    grid-template-rows: auto auto 1fr auto auto;
+    min-height: 100vh;
+}
+
+/*Tab*/
+@media screen and (min-width: 760px) {
+    .container {
+        grid-template-areas:
+        "Header Header" 
+        "nav content" 
+        "ads ads"
+        "Footer Footer";
+        grid-template-rows: auto 1fr auto auto;
+        grid-template-columns: 200px 1fr;
+    }
+}
+
+/*Desktop*/
+@media screen and (min-width:1024px) {
+    .container {
+        grid-template-areas:
+        "Header Header Header Header" 
+        "nav content content ads" 
+        "nav content content ads" 
+        "Footer Footer Footer Footer";
+        grid-template-rows: auto 1fr 1fr auto ;
+        grid-template-columns: 200px 1fr;
+    }
+}
+
+header {
+    grid-area: Header;
+    background-color: rgb(88, 88, 88);
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+}
+
+nav {
+    grid-area: nav;
+    background-color: rgb(163, 177, 170);
+    border-radius: 10px;
+    color: white;
+}
+
+.content {
+    grid-area: content;
+    background-color: rgb(186, 200, 204);
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+}
+
+
+.ads {
+    grid-area: ads;
+    background-color: #a0b3b2a9;
+    border-radius: 10px;
+    color: white;
+}
+
+
+.footer {
+    grid-area: Footer;
+    background-color: #b9b4ab;
+    border-radius: 10px;
+    color: white;
+}
